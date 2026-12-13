@@ -1,0 +1,813 @@
+{
+  "metadata": {
+    "split_file": "D:\\czs\\Desktop\\model\\MedSegAgent\\Model\\nnunet_work\\nnUNet_preprocessed\\Dataset003_Liver\\splits_final.json",
+    "fold": 0,
+    "split_role": "validation_set (used for model selection)"
+  },
+  "scoring_rules": {
+    "whole_liver": "label >= 1 (includes liver parenchyma + cancer)",
+    "cancer": "label == 2",
+    "empty_tumor_cases": "If both GT and prediction have 0 cancer voxels, Dice=1.0 and IoU=1.0. If GT has 0 cancer voxels but prediction > 0 (false positive), Dice=0.0 and IoU=0.0. Both all-case and cancer-positive-only averages are reported explicitly."
+  },
+  "completeness": {
+    "expected_count": 27,
+    "evaluated_count": 27,
+    "is_complete": true,
+    "evaluated_cases": [
+      "liver_101.nii.gz",
+      "liver_11.nii.gz",
+      "liver_112.nii.gz",
+      "liver_115.nii.gz",
+      "liver_12.nii.gz",
+      "liver_120.nii.gz",
+      "liver_128.nii.gz",
+      "liver_17.nii.gz",
+      "liver_19.nii.gz",
+      "liver_24.nii.gz",
+      "liver_25.nii.gz",
+      "liver_27.nii.gz",
+      "liver_3.nii.gz",
+      "liver_38.nii.gz",
+      "liver_40.nii.gz",
+      "liver_41.nii.gz",
+      "liver_42.nii.gz",
+      "liver_44.nii.gz",
+      "liver_5.nii.gz",
+      "liver_51.nii.gz",
+      "liver_52.nii.gz",
+      "liver_58.nii.gz",
+      "liver_64.nii.gz",
+      "liver_70.nii.gz",
+      "liver_75.nii.gz",
+      "liver_77.nii.gz",
+      "liver_82.nii.gz"
+    ],
+    "missing_gt_for_predictions": [],
+    "missing_predictions_for_expected": [],
+    "missing_gt_for_expected": [],
+    "geometry_mismatches": []
+  },
+  "summary": {
+    "num_cases": 27,
+    "num_cancer_positive_cases": 24,
+    "num_cancer_empty_gt_cases": 3,
+    "num_empty_gt_false_positives": 2,
+    "mean_liver_dice": 0.95877,
+    "median_liver_dice": 0.96559,
+    "mean_liver_iou": 0.92176,
+    "mean_cancer_dice_all": 0.64099,
+    "mean_cancer_dice_positive_only": 0.67945,
+    "median_cancer_dice_positive_only": 0.79137,
+    "mean_cancer_iou_positive_only": 0.55508
+  },
+  "case_highlights": {
+    "top_success_cases": [
+      {
+        "case": "liver_64.nii.gz",
+        "shape": [
+          512,
+          512,
+          230
+        ],
+        "spacing_mm": [
+          0.7773,
+          0.7773,
+          2.0
+        ],
+        "geometry_match": true,
+        "has_gt_cancer": true,
+        "has_pred_cancer": true,
+        "gt_cancer_ml": 216.4388,
+        "pred_cancer_ml": 206.9603,
+        "liver_dice": 0.98152,
+        "liver_iou": 0.9637,
+        "cancer_dice": 0.95557,
+        "cancer_iou": 0.91492
+      },
+      {
+        "case": "liver_82.nii.gz",
+        "shape": [
+          512,
+          512,
+          519
+        ],
+        "spacing_mm": [
+          0.625,
+          0.625,
+          0.801
+        ],
+        "geometry_match": true,
+        "has_gt_cancer": true,
+        "has_pred_cancer": true,
+        "gt_cancer_ml": 44.3084,
+        "pred_cancer_ml": 45.1323,
+        "liver_dice": 0.95989,
+        "liver_iou": 0.92287,
+        "cancer_dice": 0.90458,
+        "cancer_iou": 0.82578
+      },
+      {
+        "case": "liver_70.nii.gz",
+        "shape": [
+          512,
+          512,
+          333
+        ],
+        "spacing_mm": [
+          0.5977,
+          0.5977,
+          1.25
+        ],
+        "geometry_match": true,
+        "has_gt_cancer": true,
+        "has_pred_cancer": true,
+        "gt_cancer_ml": 53.8758,
+        "pred_cancer_ml": 42.4966,
+        "liver_dice": 0.96141,
+        "liver_iou": 0.92568,
+        "cancer_dice": 0.87064,
+        "cancer_iou": 0.77091
+      }
+    ],
+    "missed_or_low_cancer_cases": [
+      {
+        "case": "liver_42.nii.gz",
+        "shape": [
+          512,
+          512,
+          125
+        ],
+        "spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "geometry_match": true,
+        "has_gt_cancer": true,
+        "has_pred_cancer": true,
+        "gt_cancer_ml": 1.638,
+        "pred_cancer_ml": 61.726,
+        "liver_dice": 0.92985,
+        "liver_iou": 0.86889,
+        "cancer_dice": 0.03302,
+        "cancer_iou": 0.01678
+      },
+      {
+        "case": "liver_11.nii.gz",
+        "shape": [
+          512,
+          512,
+          466
+        ],
+        "spacing_mm": [
+          0.6719,
+          0.6719,
+          1.0
+        ],
+        "geometry_match": true,
+        "has_gt_cancer": true,
+        "has_pred_cancer": true,
+        "gt_cancer_ml": 4.762,
+        "pred_cancer_ml": 46.7049,
+        "liver_dice": 0.87294,
+        "liver_iou": 0.77452,
+        "cancer_dice": 0.12914,
+        "cancer_iou": 0.06903
+      },
+      {
+        "case": "liver_12.nii.gz",
+        "shape": [
+          512,
+          512,
+          455
+        ],
+        "spacing_mm": [
+          0.6543,
+          0.6543,
+          1.0
+        ],
+        "geometry_match": true,
+        "has_gt_cancer": true,
+        "has_pred_cancer": true,
+        "gt_cancer_ml": 0.3382,
+        "pred_cancer_ml": 1.3087,
+        "liver_dice": 0.97005,
+        "liver_iou": 0.94184,
+        "cancer_dice": 0.39511,
+        "cancer_iou": 0.24619
+      }
+    ],
+    "empty_gt_false_positive_cases": [
+      {
+        "case": "liver_115.nii.gz",
+        "pred_cancer_voxels": 19,
+        "pred_cancer_ml": 0.0087,
+        "cancer_dice": 0.0,
+        "is_false_positive": true
+      },
+      {
+        "case": "liver_41.nii.gz",
+        "pred_cancer_voxels": 29042,
+        "pred_cancer_ml": 29.042,
+        "cancer_dice": 0.0,
+        "is_false_positive": true
+      }
+    ]
+  },
+  "cases": [
+    {
+      "case": "liver_101.nii.gz",
+      "shape": [
+        512,
+        512,
+        683
+      ],
+      "spacing_mm": [
+        0.7051,
+        0.7051,
+        0.7
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 131.6947,
+      "pred_cancer_ml": 153.0045,
+      "liver_dice": 0.97403,
+      "liver_iou": 0.94937,
+      "cancer_dice": 0.8524,
+      "cancer_iou": 0.74277
+    },
+    {
+      "case": "liver_11.nii.gz",
+      "shape": [
+        512,
+        512,
+        466
+      ],
+      "spacing_mm": [
+        0.6719,
+        0.6719,
+        1.0
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 4.762,
+      "pred_cancer_ml": 46.7049,
+      "liver_dice": 0.87294,
+      "liver_iou": 0.77452,
+      "cancer_dice": 0.12914,
+      "cancer_iou": 0.06903
+    },
+    {
+      "case": "liver_112.nii.gz",
+      "shape": [
+        512,
+        512,
+        751
+      ],
+      "spacing_mm": [
+        0.64,
+        0.64,
+        0.8
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 0.387,
+      "pred_cancer_ml": 0.5417,
+      "liver_dice": 0.97995,
+      "liver_iou": 0.96069,
+      "cancer_dice": 0.68737,
+      "cancer_iou": 0.52366
+    },
+    {
+      "case": "liver_115.nii.gz",
+      "shape": [
+        512,
+        512,
+        846
+      ],
+      "spacing_mm": [
+        0.756,
+        0.756,
+        0.8
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": false,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 0.0,
+      "pred_cancer_ml": 0.0087,
+      "liver_dice": 0.97522,
+      "liver_iou": 0.95163,
+      "cancer_dice": 0.0,
+      "cancer_iou": 0.0
+    },
+    {
+      "case": "liver_12.nii.gz",
+      "shape": [
+        512,
+        512,
+        455
+      ],
+      "spacing_mm": [
+        0.6543,
+        0.6543,
+        1.0
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 0.3382,
+      "pred_cancer_ml": 1.3087,
+      "liver_dice": 0.97005,
+      "liver_iou": 0.94184,
+      "cancer_dice": 0.39511,
+      "cancer_iou": 0.24619
+    },
+    {
+      "case": "liver_120.nii.gz",
+      "shape": [
+        512,
+        512,
+        424
+      ],
+      "spacing_mm": [
+        0.7441,
+        0.7441,
+        1.5
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 4.345,
+      "pred_cancer_ml": 7.3892,
+      "liver_dice": 0.96559,
+      "liver_iou": 0.93348,
+      "cancer_dice": 0.67205,
+      "cancer_iou": 0.50608
+    },
+    {
+      "case": "liver_128.nii.gz",
+      "shape": [
+        512,
+        512,
+        654
+      ],
+      "spacing_mm": [
+        0.7812,
+        0.7812,
+        0.7
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 139.5185,
+      "pred_cancer_ml": 196.6204,
+      "liver_dice": 0.97175,
+      "liver_iou": 0.94505,
+      "cancer_dice": 0.75791,
+      "cancer_iou": 0.61019
+    },
+    {
+      "case": "liver_17.nii.gz",
+      "shape": [
+        512,
+        512,
+        826
+      ],
+      "spacing_mm": [
+        0.7441,
+        0.7441,
+        0.8
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 16.6903,
+      "pred_cancer_ml": 21.6182,
+      "liver_dice": 0.97753,
+      "liver_iou": 0.95605,
+      "cancer_dice": 0.84627,
+      "cancer_iou": 0.73351
+    },
+    {
+      "case": "liver_19.nii.gz",
+      "shape": [
+        512,
+        512,
+        547
+      ],
+      "spacing_mm": [
+        0.752,
+        0.752,
+        0.8
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 8.381,
+      "pred_cancer_ml": 16.9039,
+      "liver_dice": 0.96822,
+      "liver_iou": 0.9384,
+      "cancer_dice": 0.58281,
+      "cancer_iou": 0.41124
+    },
+    {
+      "case": "liver_24.nii.gz",
+      "shape": [
+        512,
+        512,
+        276
+      ],
+      "spacing_mm": [
+        0.6699,
+        0.6699,
+        1.5
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 0.9573,
+      "pred_cancer_ml": 1.0946,
+      "liver_dice": 0.95867,
+      "liver_iou": 0.92062,
+      "cancer_dice": 0.8563,
+      "cancer_iou": 0.74871
+    },
+    {
+      "case": "liver_25.nii.gz",
+      "shape": [
+        512,
+        512,
+        601
+      ],
+      "spacing_mm": [
+        0.7676,
+        0.7676,
+        0.7
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 0.1872,
+      "pred_cancer_ml": 0.0866,
+      "liver_dice": 0.96697,
+      "liver_iou": 0.93605,
+      "cancer_dice": 0.47892,
+      "cancer_iou": 0.31485
+    },
+    {
+      "case": "liver_27.nii.gz",
+      "shape": [
+        512,
+        512,
+        861
+      ],
+      "spacing_mm": [
+        0.7383,
+        0.7383,
+        0.7
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 71.6317,
+      "pred_cancer_ml": 95.5811,
+      "liver_dice": 0.97568,
+      "liver_iou": 0.95251,
+      "cancer_dice": 0.81235,
+      "cancer_iou": 0.684
+    },
+    {
+      "case": "liver_3.nii.gz",
+      "shape": [
+        512,
+        512,
+        534
+      ],
+      "spacing_mm": [
+        0.6934,
+        0.6934,
+        1.0
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 1.3427,
+      "pred_cancer_ml": 1.9989,
+      "liver_dice": 0.97438,
+      "liver_iou": 0.95004,
+      "cancer_dice": 0.78838,
+      "cancer_iou": 0.65068
+    },
+    {
+      "case": "liver_38.nii.gz",
+      "shape": [
+        512,
+        512,
+        132
+      ],
+      "spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": false,
+      "has_pred_cancer": false,
+      "gt_cancer_ml": 0.0,
+      "pred_cancer_ml": 0.0,
+      "liver_dice": 0.97104,
+      "liver_iou": 0.94371,
+      "cancer_dice": 1.0,
+      "cancer_iou": 1.0
+    },
+    {
+      "case": "liver_40.nii.gz",
+      "shape": [
+        512,
+        512,
+        122
+      ],
+      "spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 122.48,
+      "pred_cancer_ml": 98.648,
+      "liver_dice": 0.90309,
+      "liver_iou": 0.8233,
+      "cancer_dice": 0.79437,
+      "cancer_iou": 0.65889
+    },
+    {
+      "case": "liver_41.nii.gz",
+      "shape": [
+        512,
+        512,
+        113
+      ],
+      "spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": false,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 0.0,
+      "pred_cancer_ml": 29.042,
+      "liver_dice": 0.9366,
+      "liver_iou": 0.88075,
+      "cancer_dice": 0.0,
+      "cancer_iou": 0.0
+    },
+    {
+      "case": "liver_42.nii.gz",
+      "shape": [
+        512,
+        512,
+        125
+      ],
+      "spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 1.638,
+      "pred_cancer_ml": 61.726,
+      "liver_dice": 0.92985,
+      "liver_iou": 0.86889,
+      "cancer_dice": 0.03302,
+      "cancer_iou": 0.01678
+    },
+    {
+      "case": "liver_44.nii.gz",
+      "shape": [
+        512,
+        512,
+        119
+      ],
+      "spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 185.99,
+      "pred_cancer_ml": 74.16,
+      "liver_dice": 0.95973,
+      "liver_iou": 0.92257,
+      "cancer_dice": 0.55184,
+      "cancer_iou": 0.38106
+    },
+    {
+      "case": "liver_5.nii.gz",
+      "shape": [
+        512,
+        512,
+        537
+      ],
+      "spacing_mm": [
+        0.9688,
+        0.9688,
+        0.8
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 0.4054,
+      "pred_cancer_ml": 0.4317,
+      "liver_dice": 0.97417,
+      "liver_iou": 0.94965,
+      "cancer_dice": 0.79462,
+      "cancer_iou": 0.65923
+    },
+    {
+      "case": "liver_51.nii.gz",
+      "shape": [
+        512,
+        512,
+        227
+      ],
+      "spacing_mm": [
+        0.9023,
+        0.9023,
+        3.0
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 305.0776,
+      "pred_cancer_ml": 319.9413,
+      "liver_dice": 0.94918,
+      "liver_iou": 0.90327,
+      "cancer_dice": 0.86469,
+      "cancer_iou": 0.76163
+    },
+    {
+      "case": "liver_52.nii.gz",
+      "shape": [
+        512,
+        512,
+        237
+      ],
+      "spacing_mm": [
+        0.8359,
+        0.8359,
+        2.5
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 31.9628,
+      "pred_cancer_ml": 24.442,
+      "liver_dice": 0.95267,
+      "liver_iou": 0.90962,
+      "cancer_dice": 0.80868,
+      "cancer_iou": 0.67882
+    },
+    {
+      "case": "liver_58.nii.gz",
+      "shape": [
+        512,
+        512,
+        212
+      ],
+      "spacing_mm": [
+        0.6836,
+        0.6836,
+        2.0
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 1.3486,
+      "pred_cancer_ml": 0.9841,
+      "liver_dice": 0.96019,
+      "liver_iou": 0.92344,
+      "cancer_dice": 0.59856,
+      "cancer_iou": 0.4271
+    },
+    {
+      "case": "liver_64.nii.gz",
+      "shape": [
+        512,
+        512,
+        230
+      ],
+      "spacing_mm": [
+        0.7773,
+        0.7773,
+        2.0
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 216.4388,
+      "pred_cancer_ml": 206.9603,
+      "liver_dice": 0.98152,
+      "liver_iou": 0.9637,
+      "cancer_dice": 0.95557,
+      "cancer_iou": 0.91492
+    },
+    {
+      "case": "liver_70.nii.gz",
+      "shape": [
+        512,
+        512,
+        333
+      ],
+      "spacing_mm": [
+        0.5977,
+        0.5977,
+        1.25
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 53.8758,
+      "pred_cancer_ml": 42.4966,
+      "liver_dice": 0.96141,
+      "liver_iou": 0.92568,
+      "cancer_dice": 0.87064,
+      "cancer_iou": 0.77091
+    },
+    {
+      "case": "liver_75.nii.gz",
+      "shape": [
+        512,
+        512,
+        89
+      ],
+      "spacing_mm": [
+        0.7578,
+        0.7578,
+        5.0
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 7.7614,
+      "pred_cancer_ml": 8.2581,
+      "liver_dice": 0.96128,
+      "liver_iou": 0.92545,
+      "cancer_dice": 0.8195,
+      "cancer_iou": 0.6942
+    },
+    {
+      "case": "liver_77.nii.gz",
+      "shape": [
+        512,
+        512,
+        94
+      ],
+      "spacing_mm": [
+        0.781,
+        0.781,
+        5.0
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 12.9129,
+      "pred_cancer_ml": 5.7367,
+      "liver_dice": 0.95529,
+      "liver_iou": 0.91441,
+      "cancer_dice": 0.45168,
+      "cancer_iou": 0.29172
+    },
+    {
+      "case": "liver_82.nii.gz",
+      "shape": [
+        512,
+        512,
+        519
+      ],
+      "spacing_mm": [
+        0.625,
+        0.625,
+        0.801
+      ],
+      "geometry_match": true,
+      "has_gt_cancer": true,
+      "has_pred_cancer": true,
+      "gt_cancer_ml": 44.3084,
+      "pred_cancer_ml": 45.1323,
+      "liver_dice": 0.95989,
+      "liver_iou": 0.92287,
+      "cancer_dice": 0.90458,
+      "cancer_iou": 0.82578
+    }
+  ]
+}

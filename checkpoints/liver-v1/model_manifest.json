@@ -1,0 +1,75 @@
+{
+  "model_version": "liver-v1",
+  "task": "liver_tumor_nnunet",
+  "modality": "CT",
+  "backend": "nnunetv2",
+  "dataset_id": 3,
+  "dataset_name": "Dataset003_Liver",
+  "source_dataset": "MSD Task03_Liver (LiTS)",
+  "trainer": "nnUNetTrainer_250epochs",
+  "plans": "nnUNetPlans",
+  "configuration": "3d_fullres",
+  "folds": [
+    0
+  ],
+  "checkpoint_name": "checkpoint_final.safetensors",
+  "checkpoint_sha256": "56e870b15d88482b898ec852b4e83739eec9b9f2f5f2b0f5fb5000a37304d255",
+  "labels": {
+    "0": "background",
+    "1": "liver",
+    "2": "cancer"
+  },
+  "label_semantics": {
+    "multilabel": "0=background, 1=liver parenchyma, 2=cancer (inside liver)",
+    "whole_liver_mask": "multilabel >= 1 (includes cancer region)",
+    "cancer_mask": "multilabel == 2"
+  },
+  "training_setup": {
+    "epochs": 250,
+    "selected_checkpoint": "checkpoint_final.safetensors (exact checkpoint evaluated on all 27 Fold 0 validation cases)",
+    "patch_size": [
+      128,
+      128,
+      128
+    ],
+    "batch_size": 2,
+    "spacing_mm": [
+      1.0,
+      0.767578125,
+      0.767578125
+    ],
+    "planner": "ExperimentPlanner",
+    "gpu_memory_target_gb": 6.5,
+    "train_cases": 104,
+    "val_cases": 27,
+    "split_file": "Model/nnunet_work/nnUNet_preprocessed/Dataset003_Liver/splits_final.json"
+  },
+  "verified_runtime": {
+    "python": "3.12.14",
+    "torch": "2.10.0+cu128",
+    "nnunetv2": "2.9.0",
+    "nibabel": "5.5.0",
+    "numpy": "2.5.4",
+    "safetensors": "0.8.0",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU (8 GB)"
+  },
+  "frozen_at_utc": "2026-12-10T12:14:15.821156+00:00",
+  "files": {
+    "dataset.json": {
+      "bytes": 338,
+      "sha256": "1d85e4f8d31c0691f08010b8fbf9e292eea986590f6265ad12971db57831a3b2"
+    },
+    "plans.json": {
+      "bytes": 16820,
+      "sha256": "b71a0d1951c45584cdb278d9ac0a0d0d2ffac63af4859d5db1f1c44213de347b"
+    },
+    "dataset_fingerprint.json": {
+      "bytes": 23329,
+      "sha256": "72f238be1b52c803924ba848aeb17534427c64214289017c168894b0c616e0b6"
+    },
+    "fold_0/checkpoint_final.safetensors": {
+      "bytes": 124917030,
+      "sha256": "56e870b15d88482b898ec852b4e83739eec9b9f2f5f2b0f5fb5000a37304d255"
+    }
+  }
+}

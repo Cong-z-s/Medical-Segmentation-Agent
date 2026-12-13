@@ -1,0 +1,11 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Large model weights (>100MB GitHub limit) & local runtime outputs
+checkpoints/**/*.safetensors
+checkpoints/**/*.pth
+outputs/
+data/

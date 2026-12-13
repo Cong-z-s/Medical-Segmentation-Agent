@@ -1,0 +1,5 @@
+# Optional HTTP API server dependencies (only needed if running Model.api_server)
+-r requirements.txt
+starlette>=0.46.0
+uvicorn>=0.34.0
+httpx>=0.28.1
