@@ -1,0 +1,30 @@
+[
+  {
+    "setting": "Raw (no postprocess)",
+    "mean_liver_dice": 0.95877,
+    "mean_cancer_dice_positive_only": 0.67945,
+    "mean_cancer_dice_all": 0.64099,
+    "empty_gt_false_positives": 2
+  },
+  {
+    "setting": "Liver LCC + Clip + min_vol=50mm3",
+    "mean_liver_dice": 0.96274,
+    "mean_cancer_dice_positive_only": 0.68247,
+    "mean_cancer_dice_all": 0.68071,
+    "empty_gt_false_positives": 1
+  },
+  {
+    "setting": "Liver LCC + Clip + min_vol=100mm3",
+    "mean_liver_dice": 0.96274,
+    "mean_cancer_dice_positive_only": 0.66368,
+    "mean_cancer_dice_all": 0.66401,
+    "empty_gt_false_positives": 1
+  },
+  {
+    "setting": "Liver LCC + Clip + min_vol=200mm3",
+    "mean_liver_dice": 0.96274,
+    "mean_cancer_dice_positive_only": 0.62925,
+    "mean_cancer_dice_all": 0.63341,
+    "empty_gt_false_positives": 1
+  }
+]

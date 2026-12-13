@@ -1,0 +1,123 @@
+{
+  "verified": true,
+  "input_path": "D:\\czs\\Desktop\\model\\MedSegAgent\\Model\\data\\Task03_Liver\\imagesTr\\liver_77.nii.gz",
+  "input_shape": [
+    512,
+    512,
+    94
+  ],
+  "input_spacing_mm": [
+    0.781000018119812,
+    0.781000018119812,
+    5.0
+  ],
+  "model_version": "liver-v1",
+  "checkpoint_name": "checkpoint_best.safetensors",
+  "checkpoint_sha256": "fa84ed4e2680774f7deb8c88ffa68f38350c6d601890a1c64028624fff691168",
+  "configuration": "3d_fullres",
+  "folds": [
+    0
+  ],
+  "device_used": "gpu",
+  "inference_parameters": {
+    "fast": false,
+    "tile_step_size": 0.5,
+    "use_gaussian": true,
+    "use_mirroring": true
+  },
+  "run_1": {
+    "load_seconds": 6.381,
+    "inference_seconds": 284.607,
+    "elapsed_seconds": 294.022,
+    "liver": {
+      "name": "liver",
+      "label_id": 1,
+      "mask_path": "D:\\czs\\Desktop\\model\\MedSegAgent\\Model\\reports\\e2e_verify\\run_1\\liver_tumor_nnunet__liver.nii.gz",
+      "voxel_count": 612725,
+      "volume_mm3": 1868691.855,
+      "volume_ml": 1868.6919,
+      "is_empty": false,
+      "bbox_min": [
+        206,
+        145,
+        57
+      ],
+      "bbox_max": [
+        470,
+        425,
+        92
+      ]
+    },
+    "cancer": {
+      "name": "cancer",
+      "label_id": 2,
+      "mask_path": "D:\\czs\\Desktop\\model\\MedSegAgent\\Model\\reports\\e2e_verify\\run_1\\liver_tumor_nnunet__cancer.nii.gz",
+      "voxel_count": 991,
+      "volume_mm3": 3022.357,
+      "volume_ml": 3.0224,
+      "is_empty": false,
+      "bbox_min": [
+        223,
+        255,
+        72
+      ],
+      "bbox_max": [
+        409,
+        341,
+        87
+      ]
+    },
+    "execution_record_path": "D:\\czs\\Desktop\\model\\MedSegAgent\\Model\\reports\\e2e_verify\\run_1\\execution_record.json"
+  },
+  "run_2": {
+    "load_seconds": 0.503,
+    "inference_seconds": 283.109,
+    "elapsed_seconds": 283.612,
+    "liver": {
+      "name": "liver",
+      "label_id": 1,
+      "mask_path": "D:\\czs\\Desktop\\model\\MedSegAgent\\Model\\reports\\e2e_verify\\run_2\\liver_tumor_nnunet__liver.nii.gz",
+      "voxel_count": 612725,
+      "volume_mm3": 1868691.855,
+      "volume_ml": 1868.6919,
+      "is_empty": false,
+      "bbox_min": [
+        206,
+        145,
+        57
+      ],
+      "bbox_max": [
+        470,
+        425,
+        92
+      ]
+    },
+    "cancer": {
+      "name": "cancer",
+      "label_id": 2,
+      "mask_path": "D:\\czs\\Desktop\\model\\MedSegAgent\\Model\\reports\\e2e_verify\\run_2\\liver_tumor_nnunet__cancer.nii.gz",
+      "voxel_count": 991,
+      "volume_mm3": 3022.357,
+      "volume_ml": 3.0224,
+      "is_empty": false,
+      "bbox_min": [
+        223,
+        255,
+        72
+      ],
+      "bbox_max": [
+        409,
+        341,
+        87
+      ]
+    },
+    "execution_record_path": "D:\\czs\\Desktop\\model\\MedSegAgent\\Model\\reports\\e2e_verify\\run_2\\execution_record.json"
+  },
+  "reproducibility": {
+    "exact_voxel_match": true,
+    "differing_voxels": 0,
+    "total_voxels": 24641536,
+    "liver_volume_diff_ml": 0.0,
+    "cancer_volume_diff_ml": 0.0
+  }
+}
